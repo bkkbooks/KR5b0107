@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0107/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0107/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清洞真解過訣
+  date: '2015-08-28 23:49:30.973974'
+  source:
+    repository: kanripo
+    path: KR5b0107
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0107_000-ZTDZ.yaml, hash: 'sha256:3e496bc30337b1e4a970b0bd93afbe7e1fc78a4b3ace18e7d6a9c4cd68347c09'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0107_000-ZTDZ.markers.yaml, hash: 'sha256:7d6f72365b73fb18084952c47624bc8251b252afa2c2b3449cec00ec89e79582'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0107_SJB_000-060633a
+    span:
+    - body
+    - 0
+    - 4846
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:49ad08ae5b37346e0a2195c3048e70e5ad57ded2f9c8e85975d862bc90557499
